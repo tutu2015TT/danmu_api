@@ -2,11 +2,9 @@
   "name": "danmu-api",
   "outputDirectory": "./public",
   "rewrites": [
-    { "source": "/", "destination": "/node-functions/index.js" },
-    { "source": "/*", "destination": "/node-functions/index.js" }
+    { "source": "/*", "destination": "/node-functions/:splat" }
   ]
 }
-
 
 
 
